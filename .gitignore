@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.env
+sd/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Model weights & large files
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Output files
+final_output.jpg
+
+# Keep datasets examples
+!datasets/
+!datasets/*.jpg
+!datasets/*.png
+
+# Hugging Face cache
+~/.cache/huggingface/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
